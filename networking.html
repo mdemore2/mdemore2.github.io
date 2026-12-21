@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark Demore II | Utility Engineer</title>
+    <style>
+        /* --- Global Utility Styling --- */
+        :root {
+            --color-bg: #1a1a1a;
+            --color-text: #e0e0e0;
+            --color-accent: #00ffc0; /* Neon/Utility Green */
+            --color-surface: #282828;
+            --color-border: #3a3a3a;
+            --font-mono: 'SF Mono', 'Roboto Mono', monospace;
+            --font-sans: system-ui, sans-serif;
+            --spacing-unit: 1rem;
+        }
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            font-family: var(--font-mono);
+            padding: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        a {
+            color: var(--color-accent);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        a:hover {
+            color: #00cc99;
+            text-decoration: underline;
+        }
+        header {
+            border-bottom: 1px solid var(--color-border);
+            padding-bottom: 1rem;
+            margin-bottom: 3rem;
+        }
+        .header-title {
+            font-size: 2.5rem;
+            color: var(--color-accent);
+            letter-spacing: -0.05em;
+            margin-bottom: 0.5rem;
+        }
+        .header-subtitle {
+            font-size: 1.1rem;
+            color: #aaa;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .project-card {
+            background-color: var(--color-surface);
+            padding: 1.5rem;
+            border: 1px solid var(--color-border);
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--color-accent);
+        }
+        .project-card h3 {
+            font-size: 1.4rem;
+            color: var(--color-accent);
+            margin-top: 0;
+        }
+        .project-card p {
+            font-size: 0.9rem;
+            color: #ccc;
+            margin-bottom: 1rem;
+        }
+        .project-card .tags {
+            font-size: 0.75rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+        .project-card .links {
+            display: flex;
+            gap: 1rem;
+        }
+        .project-card .links a {
+            font-size: 0.9rem;
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--color-border);
+            border-radius: 3px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .project-card .links a:hover {
+            background-color: var(--color-accent);
+            color: var(--color-bg);
+            text-decoration: none;
+        }
+
+        /* Footer/Connectors */
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border);
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: #666;
+            margin: 0.5rem 0;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+            .header-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="header-title">Mark Demore II</h1>
+        <p class="header-subtitle">Utility Engineer | Open Source & System Builder</p>
+    </header>
+
+    <main>
+        <h2>Projects & Tools</h2>
+        <div class="projects-grid">
+
+            <!-- Project 1: Tidalfy -->
+            <div class="project-card">
+                <h3>Tidalfy</h3>
+                <p>Flask application for syncing music playlists between Tidal and Spotify, allowing easy sharing with friends.</p>
+                <div class="tags">Python, Flask, Music Sync</div>
+                <div class="links">
+                    <a href="https://github.com/mdemore2/tidalfy" target="_blank">Code</a>
+                    <a href="https://www.linkedin.com/in/markdemore" target="_blank">Profile</a>
+                </div>
+            </div>
+
+            <!-- Project 2: LEDispi -->
+            <div class="project-card">
+                <h3>LEDispi</h3>
+                <p>Raspberry Pi-powered LED matrix display that shows real-time flight information visible from a nearby window.</p>
+                <div class="tags">Python, Embedded, GPIO, IoT</div>
+                <div class="links">
+                    <a href="https://github.com/mdemore2/LEDispi" target="_blank">Code</a>
+                    <a href="https://www.linkedin.com/in/markdemore" target="_blank">Profile</a>
+                </div>
+            </div>
+
+            <!-- Project 3: Tidal-README -->
+            <div class="project-card">
+                <h3>Tidal-README</h3>
+                <p>GitHub Action workflow that automatically updates a repository's README with a list of your most listened-to music from Tidal.</p>
+                <div class="tags">DevOps, GitHub Actions, Automation</div>
+                <div class="links">
+                    <a href="https://github.com/mdemore2/tidal-readme" target="_blank">Code</a>
+                    <a href="https://www.linkedin.com/in/markdemore" target="_blank">Profile</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with focus on utility and minimalist design.</p>
+        <p>Connect: <a href="https://github.com/mdemore2" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/markdemore" target="_blank">LinkedIn</a></p>
+    </footer>
+</body>
+</html>
